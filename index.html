@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KOVA — Work agreed. Progress proven. Payments protected.</title>
+    <meta name="description" content="Programmable work-agreement, structured negotiation, milestone delivery, and escrow platform connecting clients and service providers." />
+    <meta property="og:title" content="KOVA — Programmable Work Agreements" />
+    <meta property="og:description" content="Work agreed. Progress proven. Payments protected." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        function isMmPortErr(val) {
+          var s = typeof val === 'string' ? val : (val && (val.message || '') + ' ' + (val.stack || '')) || '';
+          return s.indexOf('Failed to connect to MetaMask') !== -1 || s.indexOf('nkbihfbeogaeaoehlefnkodbefgpgknn') !== -1;
+        }
+        window.addEventListener('unhandledrejection', function (e) {
+          if (isMmPortErr(e && e.reason)) e.preventDefault();
+        }, true);
+        window.addEventListener('error', function (e) {
+          if (isMmPortErr(e && (e.error || e.message || e.filename))) e.preventDefault();
+        }, true);
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect x='0' y='0' width='22' height='120' fill='%2314161A'/%3E%3Crect x='0' y='40' width='22' height='40' fill='%233D5BFF'/%3E%3Cpolygon points='22,40 120,0 120,22 22,62' fill='%2314161A'/%3E%3Cpolygon points='22,58 120,98 120,120 22,80' fill='%2314161A'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-[#F3F2EE] text-[#14161A] antialiased selection:bg-[#3D5BFF]/15 selection:text-[#14161A]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
